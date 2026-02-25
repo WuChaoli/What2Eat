@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+miniprogram/node_modules/
+
+# local metadata
+.DS_Store
+
+# local agent/tool dirs
+.codex/
+.claude/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
